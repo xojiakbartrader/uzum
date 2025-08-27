@@ -4,9 +4,9 @@ import Image from "next/image";
 import { useState } from "react";
 
 const PRODUCT = {
-  title: "Minimal Wireless Headphones",
+  title: "Moshina",
   description:
-    "Yengil dizayn, kuchli tovush. Minimal va zamonaviy qulaylik uchun.",
+    "Moshina",
   image:
     "https://images.uzum.uz/d0h0ihi7s4fo7mq8u4i0/original.jpg",
   url: "https://uzum.uz/ru/product/radioupravlyaemye-mashinki-na-belyj---5-1704028?skuId=5824741",

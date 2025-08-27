@@ -2,8 +2,8 @@ import "../styles/globals.css";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Minimal Product Redirect",
-  description: "Lightweight modern product card with redirect",
+  title: "Happyjoy Uzum Market",
+  description: "Happyjoy Uzum Market",
 };
 
 export default function RootLayout({
